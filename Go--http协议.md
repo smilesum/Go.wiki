@@ -4,9 +4,7 @@
 * Content-Disposition:attachment代表附件，filename告诉浏览器将下载的文件命名为
 ```go
     w http.ResponseWriter
- 
     w.Header().Add("Content-Type", "application/octet-stream")
-
     w.Header().Add("Content-Disposition", "attachment;filename="+fileName)   
 ```
 
