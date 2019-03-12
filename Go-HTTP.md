@@ -8,3 +8,12 @@
     w.Header().Add("Content-Disposition", "attachment;filename="+fileName)   
 ```
 
+## 发送get请求
+```go
+url := "https://github.com/smilesum/Go/wiki/Go-HTTP/_edit"
+rsp, _ :=http.Get(url)
+defer rsp.Body.Close()
+
+body, _ := ioutil.ReadAll(rsp.Body)
+```
+
