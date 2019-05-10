@@ -17,6 +17,7 @@ func t() (i int){
 func main() {
 	fmt.Println(t())
 }
+输出: 10
 ```
 
 > 参考: https://studygolang.com/articles/4809
